@@ -135,8 +135,14 @@ secrets.yml
 *.out
 *.app
 
+# Data files
+data/*/raw/
+*.bag
+*.mcap
+
 # Others
 .claude
 PROJECT_PLAN.md
 CLAUDE.md
 TODO.md
+EOF
